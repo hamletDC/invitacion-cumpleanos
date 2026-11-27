@@ -162,7 +162,7 @@ footer{padding:30px 20px calc(40px + env(safe-area-inset-bottom,0px));font-famil
   <div class="card">
     <div class="row"><div class="ico">🎂</div><div><small>Motivo</small><strong>Cumpleaños de <span id="nameB">Hamlet</span></strong></div></div>
     <div class="row"><div class="ico">📅</div><div><small>Fecha</small><strong>Lunes 30 de noviembre</strong></div></div>
-    <div class="row"><div class="ico">🕕</div><div><small>Hora</small><strong>6:00 PM (18:00 hrs)</strong></div></div>
+    <div class="row"><div class="ico">🕔</div><div><small>Hora</small><strong>5:00 PM (17:00 hrs)</strong></div></div>
     <div class="row"><div class="ico">📍</div><div><small>Lugar</small><strong id="place"></strong></div></div>
   </div>
   <p class="gift">🎁 Se aceptan regalos… y si no, me conformo con que no faltes (y con el pastel) 🍰😄</p>
@@ -181,9 +181,9 @@ footer{padding:30px 20px calc(40px + env(safe-area-inset-bottom,0px));font-famil
 /* ====== EDITA AQUÍ TUS DATOS ====== */
 const CONFIG = {
   name: "Hamlet",
-  place: "Ultra",                                           // ← lugar del evento
+  place: "Ultra, segundo piso",                                           // ← lugar del evento
   phone: "941665514",                                       // ← tu número; si son 9 dígitos se añade 51 para WhatsApp
-  start: "2026-11-30T18:00:00-05:00",                       // 30 nov 2026, 6:00 PM (hora Perú)
+  start: "2026-11-30T17:00:00-05:00",                       // 30 nov 2026, 5:00 PM (hora Perú)
   durationHours: 4
 };
 /* =================================== */
@@ -192,7 +192,7 @@ const $=id=>document.getElementById(id);
 $('nameA').textContent=$('nameB').textContent=CONFIG.name;
 $('place').textContent=$('placeBig').textContent=CONFIG.place;
 const waNum=CONFIG.phone.replace(/[^\d]/g,'');
-$('waBtn').href='https://wa.me/'+(waNum.length===9?'51'+waNum:waNum)+'?text='+encodeURIComponent('¡Ahí te caigo bb! Hasta que salgamos en las noticias 😎 Confirmo el 30 a las 6:00 PM 💜');
+$('waBtn').href='https://wa.me/'+(waNum.length===9?'51'+waNum:waNum)+'?text='+encodeURIComponent('¡Ahí te caigo bb! Hasta que salgamos en las noticias 😎 Confirmo el 30 a las 5:00 PM 💜');
 
 /* Calendario */
 const t0=new Date(CONFIG.start), t1=new Date(t0.getTime()+CONFIG.durationHours*36e5);
